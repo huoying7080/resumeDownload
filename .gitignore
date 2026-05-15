@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+env/
+hire66_output/
+outputs/
+resumes/
+*.xlsx
+*.json
+run_log.txt
+*.pdf
+*.txt
+!requirements.txt
+!references/*.json

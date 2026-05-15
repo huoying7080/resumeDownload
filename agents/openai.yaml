@@ -1,0 +1,4 @@
+interface:
+  display_name: "易招聘简历汇总"
+  short_description: "下载易招聘简历，提取文本并评分汇总"
+  default_prompt: "Use $hire66-resume-summary to download and score candidates from a Hire66 share URL."

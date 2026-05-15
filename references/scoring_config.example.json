@@ -1,0 +1,58 @@
+{
+  "profile_name": "Product operations / AI product operations",
+  "strong_recommend_threshold": 88,
+  "recommend_threshold": 78,
+  "interview_threshold": 65,
+  "dimensions": [
+    {
+      "id": "ai",
+      "name": "AI/大模型/智能体/DataAgent经验",
+      "max_points": 20,
+      "target_hits": 6,
+      "keywords": ["AI", "人工智能", "大模型", "智能体", "Agent", "DataAgent", "ChatBI", "Dify", "MLOps", "DataOps", "AIGC", "算力"]
+    },
+    {
+      "id": "tob_gtm",
+      "name": "ToB/GTM/商业化/ARR/签单/收入指标",
+      "max_points": 20,
+      "target_hits": 7,
+      "keywords": ["ToB", "B端", "GTM", "商业化", "ARR", "签单", "收入", "营收", "客单价", "续费", "售卖", "销售额", "PMF", "MVP", "GA", "解决方案"],
+      "regex": ["签单[^，。；;]{0,20}\\d+", "ARR[^，。；;]{0,20}\\d+", "营收[^，。；;]{0,20}\\d+", "\\d+\\s*[wW万]\\+"]
+    },
+    {
+      "id": "product_ops",
+      "name": "产品运营核心能力",
+      "max_points": 20,
+      "target_hits": 8,
+      "keywords": ["产品运营", "产品规划", "版本", "需求", "PRD", "上线", "迭代", "用户体验", "功能", "平台运营", "产品经理", "产品化", "SOP", "知识库"]
+    },
+    {
+      "id": "growth_data",
+      "name": "增长/数据/AB实验/漏斗/用户分层",
+      "max_points": 15,
+      "target_hits": 7,
+      "keywords": ["增长", "数据", "AB", "A/B", "漏斗", "转化", "留存", "活跃", "DAU", "MAU", "画像", "分层", "埋点", "看板", "ROI", "CTR", "PV", "UV"]
+    },
+    {
+      "id": "collaboration",
+      "name": "跨部门项目推进/交付/售前协同",
+      "max_points": 10,
+      "target_hits": 5,
+      "keywords": ["跨部门", "协同", "项目管理", "交付", "售前", "客户成功", "产研", "研发", "测试", "培训", "赋能", "实施", "PMP"]
+    },
+    {
+      "id": "quantified_results",
+      "name": "量化成果密度",
+      "max_points": 10,
+      "target_hits": 8,
+      "regex": ["\\d+\\s*[%％]", "\\d+\\s*[wW万]\\+", "\\d+\\s*\\+", "\\d+\\s*家", "\\d+\\s*场", "\\d+\\s*人", "\\d+\\s*支", "\\d+\\s*亿"]
+    },
+    {
+      "id": "background",
+      "name": "学历/行业/公司背景补充",
+      "max_points": 5,
+      "target_hits": 4,
+      "keywords": ["硕士", "本科", "统招", "双一流", "华为", "帆软", "科大讯飞", "阿里", "腾讯", "字节", "互联网", "云计算", "软件", "IT服务"]
+    }
+  ]
+}
